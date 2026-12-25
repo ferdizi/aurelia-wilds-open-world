@@ -1,8 +1,8 @@
 # Aurelia Wilds — Open World Explorer
 
-![make.fun competition](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
-![make.fun rank](https://make.fun/badge/best-open-world-game-20261224-0000/ferdizi/aurelia-wilds-open-world/rank.svg)
-![make.fun reward](https://make.fun/badge/best-open-world-game-20261224-0000/ferdizi/aurelia-wilds-open-world/reward.svg)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/ferdizi/aurelia-wilds-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/ferdizi/aurelia-wilds-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 A big, bright open world you cross on foot, on horseback, and by boat.
 Follow the **golden route** from Sunpetal Meadow, through Emberbrook
